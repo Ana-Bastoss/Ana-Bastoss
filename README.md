@@ -4,7 +4,7 @@
 
 <div align="center">
 
-**[LinkedIn](https://www.linkedin.com/in/ana-beatriz-gon%C3%A7alves-bastos/)**　 · 　[Projetos](#projetos)　 · 　[Trajetória](#trajetória)　 · 　[Formação](#formação)
+**[LinkedIn](https://www.linkedin.com/in/ana-beatriz-gon%C3%A7alves-bastos/)**　 · 　[Microsoft 365](#microsoft-365)　 · 　[Projetos](#projetos)　 · 　[Trajetória](#trajetória)　 · 　[Formação](#formação)
 
 </div>
 
@@ -16,13 +16,35 @@ Hoje faço estágio na equipe de Infraestrutura e Segurança da **CAST**. Apoio 
 
 <img width="100%" src="./rede.svg" alt="Suporte com Microsoft 365, Active Directory e VPN. Laboratório com RHEL, KVM, Cockpit e SELinux. Estudos de Azure, AWS e identidade.">
 
+## Microsoft 365
+
+**“O Outlook não abre.”** O mesmo relato pode levar a encaminhamentos diferentes. Abra os dois chamados fictícios para ver como eu documentaria cada um.
+
+<details>
+<summary><strong>Vale · Quatro pessoas, duas redes e o mesmo sintoma</strong></summary>
+
+- **Impacto observado** · Entre 09h10 e 09h18, quatro pessoas perderam o acesso ao Outlook na Web e no aplicativo. O Teams segue funcionando.
+- **Hipótese** · Há indícios de uma falha compartilhada no correio. O alcance total ainda é desconhecido.
+- **Próximo passo** · Encaminhar à equipe de mensageria com horários e ambientes afetados. Conferir a integridade do serviço e comparar com acessos bem-sucedidos no mesmo intervalo.
+
+</details>
+
+<details>
+<summary><strong>Lua · Uma pessoa, dois perfis de navegador</strong></summary>
+
+- **Impacto observado** · O Outlook na Web falha em um perfil. A mesma conta funciona em outro perfil e no aplicativo de desktop.
+- **Hipótese** · A diferença entre os perfis sugere uma condição local.
+- **Próximo passo** · Manter o chamado no N1, orientar o uso temporário do aplicativo e comparar os perfis. Confirmar o acesso com a pessoa antes de encerrar o atendimento.
+
+</details>
+
 ## Projetos
 
 | Projeto | O que vale observar |
 | --- | --- |
 | ☁️ **[Arquitetura AWS para farmácias](https://github.com/Ana-Bastoss/aws-arquitetura-farmacias)** | Como separar a consulta de estoque, a aplicação e o banco de dados usando Amplify, EC2 e RDS em um estudo de caso. |
 | 📡 **[Conectividade com Python e ICMP](https://github.com/Ana-Bastoss/conectividade-icmp-python)** | Por que ver todos os nomes no terminal não prova que todos foram testados. Na versão em lote, a chamada de rede acontece depois do laço. |
-| 🧵 **[Dados judiciais em paralelo](https://github.com/Ana-Bastoss/dados-judiciais-concorrencia)** | Comparei duas implementações em Python. Com 205.122 registros, a concatenação ficou cerca de 23% mais rápida. O agrupamento por município demorou mais. |
+| 🧵 **[Dados judiciais em paralelo](https://github.com/Ana-Bastoss/dados-judiciais-concorrencia)** | Comparei duas implementações em Python. Com 205.122 registros, a concatenação levou cerca de 23% menos tempo. O agrupamento por município demorou mais. |
 | 📊 **[Risco de crédito](https://github.com/Ana-Bastoss/analise-risco-credito)** | No trabalho em grupo, desenvolvi o score exploratório e analisei valores atípicos em faturas pelo intervalo interquartil. |
 
 <details>
