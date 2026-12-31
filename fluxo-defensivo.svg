@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="titulo resumo">
+<title id="titulo">Simulação de autorização na nuvem</title>
+<desc id="resumo">A gatinha com permissão de leitura recebe acesso ao arquivo. O gato mascarado não tem essa permissão, e a solicitação é bloqueada pela política de acesso.</desc>
+<defs>
+<linearGradient id="sky" x2=".22" y2="1"><stop stop-color="#f6f8ff"/><stop offset=".55" stop-color="#f4edff"/><stop offset="1" stop-color="#e5ddff"/></linearGradient>
+<linearGradient id="lock" x2=".22" y2="1"><stop stop-color="#9879f9"/><stop offset=".55" stop-color="#7250db"/><stop offset="1" stop-color="#492baf"/></linearGradient>
+<linearGradient id="cat" x2=".22" y2="1"><stop stop-color="#ffdd9d"/><stop offset=".55" stop-color="#ffb367"/><stop offset="1" stop-color="#ed8152"/></linearGradient>
+<linearGradient id="white" x2=".22" y2="1"><stop stop-color="#ffffff"/><stop offset=".55" stop-color="#fffafd"/><stop offset="1" stop-color="#d2c9eb"/></linearGradient>
+<linearGradient id="gray" x2=".22" y2="1"><stop stop-color="#656086"/><stop offset=".55" stop-color="#3d3759"/><stop offset="1" stop-color="#2d2b4c"/></linearGradient>
+<linearGradient id="green" x2=".22" y2="1"><stop stop-color="#66e7d7"/><stop offset=".55" stop-color="#17bfa9"/><stop offset="1" stop-color="#0c8d87"/></linearGradient>
+<linearGradient id="red" x2=".22" y2="1"><stop stop-color="#ffa69b"/><stop offset=".55" stop-color="#f77185"/><stop offset="1" stop-color="#ca395e"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 28V0H28" stroke="#cab6fa" fill="none" stroke-width="1.2"/></pattern>
+<clipPath id="clip"><rect width="1200" height="310" rx="24"/></clipPath>
+<path id="s" d="M0-10Q1-1 9 0 1 1 0 10-1 1-9 0-1-1 0-10Z"/>
+<path id="head" d="M-44-6Q-50-51-36-46L-14-31Q-3-35 14-31L36-46Q50-51 44-6C69 52-69 52-44-6Z"/>
+<path id="inner" d="M-39-36l2 20 15-10ZM39-36l-2 20-15-10Z"/>
+<g id="eyes"><ellipse cx="-20" rx="6.6" ry="9"/><ellipse cx="20" rx="6.6" ry="9"/><circle cx="-22" cy="-4" r="2.6" fill="white"/><circle cx="18" cy="-4" r="2.6" fill="white"/></g>
+<path id="mouth" d="M-7 10q3 5 7 0 4 5 7 0" fill="none" stroke-width="3" stroke-linecap="round"/>
+<path id="a" d="M366 82H437Q469 82 487 97L520 121M630 116L672 90Q687 82 716 82H971"/>
+<path id="b" d="M366 223H435Q467 223 486 203L514 179M629 177L674 208Q693 222 718 222H799"/>
+<g id="server">
+<rect width="172" height="30" rx="9" fill="url(#gray)" stroke="#b6aff7" stroke-width="3"/>
+<path d="M15 10h37m-37 9h23" stroke="#8d83bd" stroke-width="4" stroke-linecap="round"/>
+<path d="M76 15h40" stroke="#e3dcff" stroke-width="10" stroke-dasharray="2 4"/>
+<circle cx="137" cy="15" r="4" fill="#cfa9ff"/><circle class="blink" cx="151" cy="15" r="4" fill="#70ffe8"/>
+</g>
+</defs>
+<style>
+@keyframes ping{to{stroke-dashoffset:-560}}
+@keyframes pulse{50%{opacity:.44}}
+@keyframes peek{0%,42%,100%{transform:translateX(0)}50%,82%{transform:translateX(4px)}}
+@keyframes wave{0%,60%,100%{transform:rotate(-8deg)}70%,90%{transform:rotate(17deg)}}
+@keyframes cloud{50%{transform:translateY(-5px)}}
+@keyframes check{0%,30%,58%,100%{transform:scale(1)}43%{transform:scale(1.065)}}
+@keyframes shake{0%,80%,100%{transform:translateX(0)}85%,95%{transform:translateX(-3px)}90%{transform:translateX(3px)}}
+@media(prefers-reduced-motion:no-preference){
+.flow{animation:ping 4.2s linear infinite}
+.red{animation-delay:-2s}
+.blink{animation:pulse 1.8s ease-in-out infinite}
+.peek{animation:peek 3.8s ease-in-out infinite}
+.wave{animation:wave 3.5s ease-in-out infinite;transform-origin:1117px 141px}
+.cloud{animation:cloud 4.4s ease-in-out infinite}
+.verify{animation:check 4.2s ease-in-out infinite;transform-origin:570px 148px}
+.deny{animation:shake 4.2s linear infinite}
+}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="310" fill="url(#sky)"/>
+<rect width="1200" height="310" fill="url(#grid)" opacity=".53"/>
+<path d="M-10 158Q28 122 64 155Q126 134 142 153H351L368 158" fill="#f9f9ff" opacity=".72"/>
+<path d="M825 317Q832 273 897 292 911 218 1045 252 1137 185 1212 244V314Z" fill="#d4c6fb"/>
+<path d="M-2 318Q39 274 92 295 113 253 162 289 205 271 231 315ZM934 313Q959 271 1027 293 1055 266 1090 288 1147 244 1206 281V321Z" fill="white" opacity=".6"/>
+<g class="blink"><g fill="#9f86e6"><use xlink:href="#s" transform="translate(422 26) scale(0.85)"/><use xlink:href="#s" transform="translate(438 265) scale(1.3)"/><use xlink:href="#s" transform="translate(671 30) scale(1)"/><use xlink:href="#s" transform="translate(1172 91) scale(1.2)"/><use xlink:href="#s" transform="translate(939 183) scale(0.8)"/><use xlink:href="#s" transform="translate(720 168) scale(0.8)"/><use xlink:href="#s" transform="translate(265 147) scale(0.7)"/><use xlink:href="#s" transform="translate(28 159) scale(0.65)"/></g><g fill="#efad49"><use xlink:href="#s" transform="translate(534 32) scale(1)"/><use xlink:href="#s" transform="translate(955 35) scale(0.9)"/><use xlink:href="#s" transform="translate(468 145) scale(0.7)"/><use xlink:href="#s" transform="translate(1140 31) scale(1.25)"/><use xlink:href="#s" transform="translate(319 270) scale(0.75)"/></g></g>
+<g fill="none" stroke-linecap="round">
+<use xlink:href="#a" stroke="#2cac9f" stroke-width="5"/>
+<use xlink:href="#b" stroke="#dc7189" stroke-width="5"/>
+<g class="flow" stroke="#93ffed" stroke-dasharray="11 129" stroke-width="8"><use xlink:href="#a"/></g>
+<g class="flow red" stroke="#ffccd2" stroke-dasharray="11 129" stroke-width="8"><use xlink:href="#b"/></g>
+</g>
+<g fill="#fff" stroke-width="4">
+<circle cx="366" cy="82" r="7" stroke="#2cac9f"/><circle cx="366" cy="223" r="7" stroke="#dc7189"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+<g transform="translate(87 83)">
+<circle r="58" fill="#d2f3f2" stroke="#fff" stroke-width="4"/>
+<use xlink:href="#head" fill="url(#cat)" stroke="#dc7d44" stroke-width="2"/>
+<use xlink:href="#inner" fill="#e98072"/>
+<path d="M-10-32l5 13 4-14 6 14 6-13" fill="#e88551"/>
+<path d="M-42 19Q-18 5-14 12Q0-12 14 12Q24 6 42 19Q33 37 0 36T-42 19" fill="#fff5dc"/>
+<use xlink:href="#eyes" fill="#382640"/>
+<path d="M-5 5H5L0 11Z" fill="#d65868"/>
+<use xlink:href="#mouth" stroke="#69364f"/>
+<path d="M-38 11h10m56 0h10" stroke="#ed8e79" stroke-width="5" stroke-linecap="round" transform="scale(1.04)"/>
+<g transform="translate(41 31)"><circle r="17" fill="url(#green)" stroke="#fff" stroke-width="3"/>
+<path d="M-8-1l6 6L8-6" stroke="white" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+</g>
+<g transform="translate(87 223)">
+<circle r="58" fill="#ffdae3" stroke="#fff" stroke-width="4"/>
+<g class="deny"><use xlink:href="#head" fill="url(#gray)" stroke="#282545" stroke-width="2"/>
+<use xlink:href="#inner" fill="#af7798"/>
+<path d="M-45-9Q-27-22 0-11Q28-22 47-10L42 8Q22 17 0 7Q-23 17-42 8Z" fill="#181631"/>
+<g class="peek" fill="#f7c364">
+<path d="M-31-8l21 6Q-21 15-31-8M31-8L10-2Q21 15 31-8"/>
+<path d="M-20-4v6m40-6v6" stroke="#281c38" stroke-width="4"/></g>
+<path d="M-6 9H6L0 14Z" fill="#fa9bb5"/>
+<path d="M-6 19Q1 13 7 19" stroke="#f8cbda" stroke-width="2" fill="none"/>
+<path d="M35 12l15-3M34 16l16 4M-35 12l-15-3M-34 16l-16 4" stroke="#d7bded" stroke-width="2"/></g>
+<g transform="translate(41 31)"><circle r="17" fill="url(#red)" stroke="white" stroke-width="3"/>
+<path d="M-6-6L6 6M-6 6 6-6" stroke="white" stroke-width="4" stroke-linecap="round"/></g>
+</g>
+<g fill="#302749" font-weight="bold" font-size="25">
+<text x="168" y="75">Conta A</text><text x="168" y="218">Conta B</text></g>
+<g font-size="20" fill="#554d72"><text x="168" y="105">Com permissão</text><text x="168" y="248">Sem permissão</text></g>
+<g class="verify">
+<circle cx="570" cy="147" r="91" fill="#dcd1fa" opacity=".73"/>
+<circle cx="570" cy="147" r="83" stroke="#fff" stroke-width="4" fill="#f0e9ff"/>
+<path d="M570 79l58 20v45q0 45-58 76-58-31-58-76V99Z" fill="url(#lock)" stroke="#5341ab" stroke-width="3"/>
+<path d="M570 88l49 17v38q0 40-49 66-49-26-49-66v-38Z" fill="none" stroke="#c7afff" stroke-width="2.5"/>
+<g fill="none" stroke="white" stroke-width="7"><path d="M554 145v-14a16 16 0 0 1 32 0v14"/></g>
+<rect x="544" y="138" width="52" height="39" rx="8" fill="white"/>
+<path d="M570 154v9" stroke="#6345bf" stroke-width="5" stroke-linecap="round"/><circle cx="570" cy="154" r="5" fill="#6345bf"/>
+</g>
+<g text-anchor="middle" font-size="23" font-weight="700">
+<text x="570" y="270" fill="#493476">Política de acesso</text>
+<text x="808" y="56" fill="#096e69">Acesso liberado</text>
+<text x="802" y="270" fill="#a82e52">Acesso negado</text></g>
+<g transform="translate(808 82)"><circle r="19" fill="url(#green)" stroke="white" stroke-width="3"/>
+<path d="M-9-1l6 7L9-6" stroke="white" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+<g class="deny"><circle cx="802" cy="222" r="23" fill="url(#red)" stroke="white" stroke-width="4"/>
+<path d="M793 213l18 18m-18 0 18-18" stroke="white" stroke-width="5" stroke-linecap="round"/></g>
+<g class="cloud">
+<ellipse cx="1047" cy="225" rx="121" ry="15" fill="#aa95df" opacity=".55"/>
+<path d="M949 203C882 210 883 121 932 115Q942 60 995 69Q1033-4 1103 45Q1142 67 1131 113C1208 117 1197 207 1141 201Z" fill="url(#white)" stroke="#c2b6ec" stroke-width="3"/>
+<g transform="translate(1042 101)">
+<use xlink:href="#head" fill="url(#white)" stroke="#79639e" stroke-width="3"/>
+<use xlink:href="#inner" fill="#fdacbb"/>
+<path d="M-36-41L-16-29Q-2-12-42-1Z" fill="#f8b363"/>
+<path d="M41-43Q1-25 18-19L45-3" fill="#514862"/>
+<path d="M-29 1q7-12 16 0M13 1q7-12 16 0" stroke="#272442" fill="none" stroke-width="4" stroke-linecap="round"/>
+<path d="M-5 4H5L0 11Z" fill="#e9849c"/>
+<use xlink:href="#mouth" stroke="#483352"/>
+<path d="M-34 10h8m52 0h8" stroke="#ffb1c3" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g class="wave">
+<path d="M1083 150Q1116 148 1112 123T1132 104Q1151 139 1110 163Z" fill="url(#white)" stroke="#79639e" stroke-width="3"/>
+<path d="M1119 120q9-9 12 2-8 6-12-2" fill="#f798b5"/><circle cx="1119" cy="111" r="2.5" fill="#f798b5"/><circle cx="1127" cy="110" r="2.5" fill="#f798b5"/>
+</g>
+<use xlink:href="#server" transform="translate(960 136) scale(1)"/><use xlink:href="#server" transform="translate(960 168) scale(1)"/>
+<path d="M970 137q-22 4-24-9-2-12 8-18" fill="none" stroke="#d79c56" stroke-width="11" stroke-linecap="round"/>
+<path d="M1000 137q12-17 30 0 0 13-15 12-15 0-15-12Z" fill="url(#white)" stroke="#79639e" stroke-width="2"/>
+</g>
+<text x="1045" y="270" fill="#42366b" font-weight="bold" font-size="23" text-anchor="middle">Arquivo na nuvem</text>
+</g></g></svg>
