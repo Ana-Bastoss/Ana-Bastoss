@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-labelledby="title desc">
+<title id="title">Ana Bastos • Infraestrutura, Microsoft 365 e Segurança</title>
+<desc id="desc">Um gatinho de fones programa no notebook sobre um servidor nas nuvens. O amigo caramelo dorme ao lado de um escudo aceso.</desc>
+<defs>
+<linearGradient id="sky" x2="1" y2=".32"><stop offset="0%" stop-color="#191434"/><stop offset="50%" stop-color="#292051"/><stop offset="100%" stop-color="#4a317d"/></linearGradient>
+<radialGradient id="aura" cx=".52" cy=".54" r=".52"><stop offset="0%" stop-color="#b08aff"/><stop offset="50%" stop-color="#6b44ad"/><stop offset="100%" stop-color="#3d296f"/></radialGradient>
+<linearGradient id="cloud" x2="0" y2="1"><stop offset="0%" stop-color="#fffaff"/><stop offset="50%" stop-color="#e4defe"/><stop offset="100%" stop-color="#b49ceb"/></linearGradient>
+<linearGradient id="purple" x2="0" y2="1"><stop offset="0%" stop-color="#e5d7ff"/><stop offset="33%" stop-color="#b88bf7"/><stop offset="67%" stop-color="#9164e9"/><stop offset="100%" stop-color="#6540ad"/></linearGradient>
+<linearGradient id="ear" x2="0" y2="1"><stop offset="0%" stop-color="#443864"/><stop offset="50%" stop-color="#211e40"/><stop offset="100%" stop-color="#15142a"/></linearGradient>
+<radialGradient id="face" cx=".47" cy=".1" r=".99"><stop offset="0%" stop-color="#504668"/><stop offset="33%" stop-color="#312a4c"/><stop offset="67%" stop-color="#211d38"/><stop offset="100%" stop-color="#3ea6bc"/></radialGradient>
+<linearGradient id="eyes" x2="0" y2="1"><stop offset="0%" stop-color="#090922"/><stop offset="33%" stop-color="#1b153a"/><stop offset="67%" stop-color="#106882"/><stop offset="100%" stop-color="#71f5ed"/></linearGradient>
+<linearGradient id="notebook" x2=".66" y2="1"><stop offset="0%" stop-color="#efe9ff"/><stop offset="50%" stop-color="#c0a1f6"/><stop offset="100%" stop-color="#946de6"/></linearGradient>
+<linearGradient id="green" x2=".14" y2="1"><stop offset="0%" stop-color="#bbfff4"/><stop offset="33%" stop-color="#40efdf"/><stop offset="67%" stop-color="#1cc8bd"/><stop offset="100%" stop-color="#159aab"/></linearGradient>
+<linearGradient id="ginger" x2="0" y2="1"><stop offset="0%" stop-color="#ffda92"/><stop offset="50%" stop-color="#ffaa5c"/><stop offset="100%" stop-color="#e57b50"/></linearGradient>
+<radialGradient id="fade"><stop offset=".5" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient><mask id="transp"><ellipse cx="940" cy="206" rx="374" ry="316" fill="url(#fade)"/></mask><pattern id="p" width="62" height="62" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.1" fill="#d0ceff"/><circle cx="48" cy="32" r=".6" fill="#fff"/></pattern>
+<clipPath id="typezone"><rect x="290" y="257" width="230" height="42"/></clipPath><clipPath id="crop"><rect width="1200" height="370" rx="28"/></clipPath>
+<path id="s" d="M0-10Q1-1 9 0 1 1 0 10-1 1-9 0-1-1 0-10"/>
+<g id="paw" fill="#fff">
+<path d="M-13 8Q-8-4 0-4T13 8Q17 18 5 15Q0 13-5 15Q-17 18-13 8"/>
+<ellipse cx="0" rx="4" ry="6" transform="translate(-14 -6) rotate(-30)"/><ellipse cx="-5" cy="-13" rx="4" ry="6"/><ellipse cx="5" cy="-13" rx="4" ry="6"/><ellipse rx="4" ry="6" transform="translate(14 -6) rotate(30)"/>
+</g>
+<g id="eye">
+<ellipse rx="18" ry="23" fill="url(#eyes)" stroke="#16122b" stroke-width="3"/>
+<ellipse rx="13" ry="17" cy="-3" fill="#11112b"/>
+<path d="M-12 12Q0 27 12 12" fill="#76ffe9"/>
+<g fill="white"><circle cx="-5" cy="-10" r="6"/><circle cx="8" cy="-3" r="2.6"/><circle cx="-9" cy="9" r="2"/></g>
+</g>
+<g id="unit">
+<rect x="795" y="0" width="297" height="22" rx="6" fill="#252343" stroke="#ac98ef"/>
+<path d="M806 9h22m-22 5h15m19-5h57m-57 5h57" stroke="#7f78af" stroke-width="2" stroke-linecap="round"/>
+<path d="M975 9h61" stroke="#ac97ef" stroke-width="6" stroke-dasharray="2 3"/>
+<g fill="#60fae1" class="led"><circle cx="1053" cy="11" r="3"/><circle cx="1064" cy="11" r="3"/></g><circle cx="1075" cy="11" r="3" fill="#c09aff"/>
+</g>
+</defs>
+<style>
+@keyframes drift{50%{transform:translateY(-7px)}}
+@keyframes blink{0%,41%,45%,100%{transform:scaleY(1)}43%{transform:scaleY(.06)}}
+@keyframes typing{50%{transform:translateY(-5px)}}
+@keyframes tail{50%{transform:rotate(-9deg)}}
+@keyframes twinkle{50%{opacity:.35}}
+@keyframes text{0%,10%{transform:translateX(-173px)}64%,94%{transform:translateX(0)}100%{transform:translateX(-173px)}}
+@keyframes signal{to{stroke-dashoffset:-74}}
+@media(prefers-reduced-motion:no-preference){
+.drift{animation:drift 5s ease-in-out infinite}
+.shield{animation:drift 4s ease-in-out -2.5s infinite}
+.light{animation:twinkle 3s ease-in-out infinite}
+.led{animation:twinkle 1.4s steps(2) infinite}
+.type{animation:text 8s steps(16,end) infinite}
+.blink{transform-origin:882px 162px;animation:blink 5.6s infinite}
+.left,.right{animation:typing .51s ease-in-out infinite}
+.right{animation-delay:-.25s}
+.tail{transform-origin:808px 275px;animation:tail 4s ease-in-out infinite}
+.signal{animation:signal 10s linear infinite}
+}
+</style>
+<g clip-path="url(#crop)">
+<rect width="1200" height="370" fill="url(#sky)"/>
+<ellipse cx="940" cy="206" rx="374" ry="316" fill="url(#aura)" opacity=".72" mask="url(#transp)"/>
+<rect width="1200" height="370" fill="url(#p)" opacity=".31"/>
+<g fill="none" stroke="#bea4ff" stroke-width="1.4" opacity=".45">
+<path d="M568 333Q633 138 915 59T1285 165" stroke-dasharray="3 10" class="signal"/>
+<path d="M657 409Q573 318 850 182T1246 134" opacity=".7"/>
+<path d="M773 4Q677 143 929 242T1256 186" opacity=".5"/>
+</g>
+<g class="light"><g fill="#fdf9ff"><use xlink:href="#s" transform="translate(52 29) scale(0.5)"/><use xlink:href="#s" transform="translate(491 71) scale(0.92)"/><use xlink:href="#s" transform="translate(662 53) scale(0.9)"/><use xlink:href="#s" transform="translate(1021 45) scale(0.61)"/><use xlink:href="#s" transform="translate(1145 154) scale(0.85)"/><use xlink:href="#s" transform="translate(750 298) scale(1.1)"/><use xlink:href="#s" transform="translate(572 124) scale(0.63)"/></g><g fill="#ffd57f"><use xlink:href="#s" transform="translate(467 80) scale(1.44)"/><use xlink:href="#s" transform="translate(733 106) scale(1.42)"/><use xlink:href="#s" transform="translate(666 233) scale(1.46)"/><use xlink:href="#s" transform="translate(1144 53) scale(1.15)"/></g></g>
+<g fill="#c19aff"><use xlink:href="#s" transform="translate(443 80) scale(0.58)"/><use xlink:href="#s" transform="translate(703 80) scale(0.5)"/><use xlink:href="#s" transform="translate(1168 204) scale(0.72)"/><use xlink:href="#s" transform="translate(711 270) scale(0.73)"/><use xlink:href="#s" transform="translate(554 298) scale(0.57)"/></g>
+<path d="M295 370q55-28 91-8 32-28 94-9 23-46 73-38 25-52 84-37c17-54 101-43 106 5h475v120Z" fill="#886ace" opacity=".33"/>
+<path d="M436 380q39-30 92-21 13-40 62-36 58-64 117-15l278 47q44-64 84-68 54-79 88-37 10-27 48-32v169Z" fill="#bda5ff" opacity=".44"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<g transform="translate(78 67)" fill="none" stroke="#91f9e1" stroke-width="2.5"><path d="M0 10C-25-16 25-16 0 10Z"/><circle cy="-2" r="3"/></g>
+<text x="102" y="74" fill="#b6ffef" font-size="16" font-weight="700" letter-spacing="3">BRASÍLIA, DF</text>
+<text x="64" y="165" textLength="479" lengthAdjust="spacingAndGlyphs" fill="#fffaff" font-size="96" font-weight="700" letter-spacing="-5">Ana Bastos</text>
+<text x="70" y="214" font-size="25" fill="#e7defe" font-weight="600" letter-spacing="-.42" textLength="482" lengthAdjust="spacingAndGlyphs">Infraestrutura · Microsoft 365 · Segurança</text>
+</g>
+<rect x="70" y="251" width="478" height="59" rx="16" fill="#16142e" stroke="#7866aa" stroke-width="1.4"/>
+<circle cx="96" cy="281" r="5.5" fill="#f4a5da"/><circle cx="114" cy="281" r="5.5" fill="#ffcd78"/><circle cx="132" cy="281" r="5.5" fill="#73e7dc"/>
+<g font-size="18" font-family="DejaVu Sans Mono,Consolas,monospace">
+<text x="157" y="287" fill="#80f6dc">ana@cloud<tspan fill="#ceb7ff">:~$</tspan></text>
+<text x="300" y="287" textLength="173" lengthAdjust="spacingAndGlyphs" fill="#fff">cat sobre-mim.md</text>
+<g clip-path="url(#typezone)"><g class="type"><rect x="475" y="263" width="184" height="36" fill="#16142e"/><rect x="475" y="271" width="9" height="20" fill="#78ffe6" class="led"/></g></g>
+</g>
+<g class="drift">
+<path d="M578 188q-15-22 25-32t55-2q42-18 60 6 35-4 40 14 7 25-49 30l-99-2q-27 0-32-14" fill="#8770c7"/>
+<path d="M572 184q-7-23 32-25 21-24 57-8 44-19 57 5 42-1 37 23-5 19-38 15-36 17-52 1-33 12-51 0-37 6-42-11" fill="url(#cloud)"/>
+<path d="M641 160C667 84 727 117 729 146Q741 172 686 164Z" fill="url(#ginger)"/>
+<path d="M709 134q10-18 20-9t1 29q-9 10-29 5" fill="none" stroke="#ffbd77" stroke-width="12" stroke-linecap="round"/>
+<path d="M658 138q-4 37 13 38t9-34M696 142q-12 15-6 27 13 16 18-18" fill="#fff0d9"/>
+<path d="M602 130q-5-34 3-36 7-4 27 13 13-2 22 0 33-28 31 2l-2 21q14 35-41 37t-40-37Z" fill="url(#ginger)" stroke="#ffd692" stroke-width="2"/>
+<path d="M607 104l3 18 14-11Zm72-3-13 11 11 9Z" fill="#e8847b"/>
+<path d="M631 108q6 17 7-1m9 0q3 16 7 0m-32 22-13 2 2 4" fill="#e47c4a"/>
+<path d="M604 148q4-10 18-3 14-10 19-19 9 16 25 19 10-6 16 4-3 19-41 19t-37-20Z" fill="#fff0db"/>
+<path d="M616 134q6 7 13 0m26 0q6 7 13 0m-32 11q3 5 6 0 3 5 6 0" fill="none" stroke="#6a3440" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M638 141h8l-4 5" fill="#d76b67"/><path d="M610 142h8m48 0h8" stroke="#f5927b" stroke-width="5" stroke-linecap="round"/>
+</g>
+<path d="M536 375q29-35 85-17 7-39 54-32 15-31 74-15 52-40 116-15l142 31q33-34 67-20 17-41 64-32 37-8 64 21v86" fill="url(#cloud)"/>
+<g class="tail" fill="none" stroke-linecap="round">
+<path d="M815 283Q720 296 728 239c3-27 26-24 32-4" stroke="#211c39" stroke-width="30"/>
+<path d="M731 264q-11-22-1-33 10-17 22-5" stroke="#54456d" stroke-width="7"/>
+<path d="M732 250l-15-3m20-14-15-7" stroke="#8871a9" stroke-width="5"/>
+</g>
+<path d="M770 276Q776 192 827 190H947L992 299H781Z" fill="url(#ear)"/>
+<path d="M815 211Q869 264 914 233l14 31q-57-11-77-2l2-11-20 1Z" fill="#e7e5fd"/>
+<path d="M759 151C770-9 987-12 995 151" fill="none" stroke="#251d44" stroke-width="26"/>
+<path d="M759 151C770-9 987-12 995 151" fill="none" stroke="url(#purple)" stroke-width="19"/>
+<rect x="962" y="125" width="51" height="79" rx="22" fill="url(#purple)"/>
+<path d="M781 125Q777 41 789 36T851 71Q880 65 915 71Q969 26 977 42T983 128C1024 267 734 267 781 125Z" fill="url(#face)" stroke="#251e40" stroke-width="5"/>
+<path d="M797 54l3 54q12-18 33-26ZM966 55l-1 49-36-23Z" fill="#b16ca3"/>
+<path d="M801 71l5 28 15-14ZM962 71l-5 27-15-14Z" fill="#e9a8bc"/>
+<path d="M816 102Q870 49 943 95Q875 57 816 102" fill="#75608d"/>
+<path d="M865 79l9 16 1-18 11 17 4-14" fill="#736192"/>
+<path d="M825 131q6-7 17-5m81 0q10-2 17 5" fill="none" stroke="#191734" stroke-linecap="round" stroke-width="5"/>
+<g class="blink"><use xlink:href="#eye" transform="translate(837 162) scale(1)"/><use xlink:href="#eye" transform="translate(932 162) scale(1)"/></g>
+<path d="M872 182Q884 187 896 182Q884 211 872 182" fill="#f395ac"/>
+<path d="M868 177q9 11 16-1 7 12 16 1" fill="none" stroke-linecap="round" stroke="#100f2a" stroke-width="4"/>
+<path d="M876 169h16Q884 183 876 169" fill="#ffb7d7"/>
+<path d="M815 187h15m111 0h15" stroke="#ef90be" stroke-width="8" stroke-linecap="round"/>
+<path d="M816 194l-24-1m25 6-22 7m156-13 29-2m-29 8 23 6" stroke="#ddb7d1" stroke-width="2.5"/>
+<g transform="rotate(-9 770 170)">
+<rect x="751" y="124" width="49" height="83" rx="23" fill="#191630"/>
+<rect x="745" y="127" width="42" height="75" rx="21" fill="url(#purple)" stroke="#d7b7ff" stroke-width="3"/>
+<use xlink:href="#paw" transform="translate(766 168) scale(0.72)"/>
+</g>
+<path d="M767 201q6 28 63 19" stroke="#c29bfb" stroke-width="6" fill="none"/>
+<rect x="821" y="211" width="32" height="15" rx="7" fill="#64ebd5"/>
+<path d="M779 280h302l25 25H784Z" fill="#ab92df"/>
+<rect x="785" y="296" width="318" height="57" rx="12" fill="#534784" stroke="#d9c4ff" stroke-width="4"/>
+<use xlink:href="#unit" transform="translate(0 301) scale(1)"/><use xlink:href="#unit" transform="translate(0 326) scale(1)"/>
+<path d="M829 275h271l-9 18H828q-14-2-15-16" fill="url(#purple)"/>
+<path d="M818 275l31-16h202l23 18Z" fill="#d7c5ff"/>
+<path d="M846 269h97" stroke="#6158a0" stroke-width="8" stroke-dasharray="9 4"/>
+<path class="right" d="M887 244Q930 217 946 256Q939 272 902 262Z" fill="url(#ear)" stroke="#77669c" stroke-width="3"/>
+<g class="left">
+<path d="M796 241Q807 289 888 271Q903 239 842 244" fill="url(#ear)" stroke="#604f7c" stroke-width="3"/>
+<path d="M869 273v-10m10 9v-9" stroke="#16132b" stroke-width="3"/>
+</g>
+<path d="M916 278l30-75q4-9 16-10l154-7q15-1 11 14l-26 76q-3 8-13 8H918Z" fill="#7651bc"/>
+<path d="M913 278l30-75q4-9 16-10l154-7q15-1 11 14l-26 72q-2 6-12 6Z" fill="url(#notebook)" stroke="#e3ccff" stroke-width="3"/>
+<use xlink:href="#paw" transform="translate(1020 237) scale(1.1)"/>
+<g class="shield">
+<g transform="rotate(12 1082 118)">
+<path d="M1073 61l46 16v35q0 33-46 56-46-23-46-56V77Z" fill="#0d728c"/>
+<path d="M1082 58l46 16v35q0 33-46 56-46-23-46-56V74Z" fill="url(#green)" stroke="#acfbee" stroke-width="4"/>
+<path d="M1082 67l38 14v26q0 29-38 48-38-19-38-48V81Z" fill="none" stroke="#11abbb" stroke-width="3"/>
+<path d="M1063 108l14 14 26-32" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+<path d="M1059 374q4-25 44-23 13-44 49-16 16-35 56-20v65M636 373q10-24 26-19 16-40 55-6 35-34 57-3 31 2 35 31" fill="url(#cloud)"/>
+</g></svg>
