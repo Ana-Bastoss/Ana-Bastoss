@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="78" viewBox="0 0 280 78">
+<title>Credenciais</title><rect x="1" y="1" width="278" height="76" rx="20" fill="#173531" stroke="#93d5c6" stroke-width="1"/>
+<g transform="translate(27,22) scale(1.42)"><path d="M7 14 5 22l7-4 7 4-2-8M9 8l2 2 4-4" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="8" r="7" fill="none" stroke="white" stroke-width="2"/></g>
+<text x="79" y="49" fill="white" font-family="Arial, sans-serif" font-size="29" font-weight="bold">Credenciais</text>
+</svg>
